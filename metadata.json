@@ -1,0 +1,6 @@
+{
+  "name": "FlowOS",
+  "description": "Collaborative Kanban workspace with embedded Pomodoro focus timers, board sharing, member invitations, and task assignments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
